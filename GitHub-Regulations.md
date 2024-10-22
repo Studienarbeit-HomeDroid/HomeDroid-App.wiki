@@ -1,4 +1,4 @@
-# Commit Messages
+### Commit Messages
 
  - feat: new feature
  - bug: bug fix
